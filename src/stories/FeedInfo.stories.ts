@@ -21,7 +21,7 @@ export const DefaultFeedInfo: Story = {
       orders: [
         {
           _id: '11111',
-          status: 'ready',
+          status: 'done',
           name: 'Burger',
           createdAt: '',
           updatedAt: '',
