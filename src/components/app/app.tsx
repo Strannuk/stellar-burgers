@@ -11,7 +11,6 @@ import {
   Register,
   ResetPassword
 } from '@pages';
-import '../../index.css';
 import styles from './app.module.css';
 
 import {
@@ -37,18 +36,7 @@ const App = () => {
   }, [dispatch]);
 
   const handleCloseModal = () => {
-    if (background) {
-      navigate(-1);
-    } else {
-      const { pathname } = location;
-      if (pathname.startsWith('/feed/')) {
-        navigate('/feed');
-      } else if (pathname.startsWith('/profile/orders/')) {
-        navigate('/profile/orders');
-      } else {
-        navigate('/');
-      }
-    }
+    navigate(-1);
   };
 
   const routes = (
